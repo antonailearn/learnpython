@@ -1,0 +1,15 @@
+[{
+    "UserName" : "Anton",
+    "City" : "Chennai",
+    "salary" : "10000"
+},
+{
+    "UserName" : "Praveen",
+    "City" : "Naamakkal",
+    "salary" : "50000"
+},
+{
+    "UserName" : "",
+    "City" : "Madurai",
+    "salary" : "20000"
+}]
